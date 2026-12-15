@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyber-bazi"
+version = "0.1.0"
+description = "Offline Four Pillars calculations for a portable cultural-entertainment Agent Skill"
+readme = "README.en.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["lunar-python==1.4.8", "tzdata==2025.2"]
+
+[project.optional-dependencies]
+audit = ["sxtwl==2.0.7"]
+
+[project.scripts]
+cyber-bazi = "cyber_bazi.chart:main"
+
+[tool.setuptools]
+packages = ["cyber_bazi"]
+package-dir = {cyber_bazi = "scripts"}
